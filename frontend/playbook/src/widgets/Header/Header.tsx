@@ -7,11 +7,10 @@ export function Header(){
         <header>
             <Container fluid>
                 <Row className="d-flex align-items-center justify-content-between">
-                    <Col md={4} xs={6}>
+                    <Col md={4}>
                         <PlayCircle fontSize={20}/>
                     </Col>
-                    
-                    <Col md={8} xs={12} className="d-flex align-items-center justify-content-end gap-3">
+                    <Col md={8} className="d-flex align-items-center justify-content-end gap-3">
                         <HeaderNavbar/>
                     </Col>
                 </Row>
@@ -25,7 +24,7 @@ function HeaderNavbar() {
         <div>
             <Navbar expand="lg">
                 <Navbar.Collapse id="basic-navbar-nav">
-                    <Nav className="d-flex align-items-center gap-3">
+                    <Nav>
                         <Nav.Link href="#home">Home</Nav.Link>
                         <Nav.Link href="#playbooks">Playbooks</Nav.Link>
                         <Nav.Link href="#settings">Settings</Nav.Link>
