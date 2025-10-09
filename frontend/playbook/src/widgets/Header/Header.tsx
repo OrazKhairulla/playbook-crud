@@ -1,12 +1,13 @@
 import { Container, Nav, Navbar, Row,Col } from "react-bootstrap";
-import { PlayCircle } from "react-bootstrap-icons";
+import {PlayCircle } from "react-bootstrap-icons";
+import {Link} from "react-router-dom";
 
 
 export function Header(){
     return (
-        <header>
+        <header className="bg-secondary">
             <Container fluid>
-                <Row className="d-flex align-items-center justify-content-between">
+                <Row className="d-flex align-items-center justify-content-between bg" >
                     <Col md={4}>
                         <PlayCircle fontSize={20}/>
                     </Col>
@@ -25,8 +26,8 @@ function HeaderNavbar() {
             <Navbar expand="lg">
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav>
-                        <Nav.Link href="#home">Home</Nav.Link>
-                        <Nav.Link href="#playbooks">Playbooks</Nav.Link>
+                        <Nav.Link as={Link} to='/'>Home</Nav.Link>
+                        <Nav.Link as={Link} to='/playbooks' >Playbooks</Nav.Link>
                         <Nav.Link href="#settings">Settings</Nav.Link>
                         <Nav.Link href="#manual">Manual</Nav.Link>
                     </Nav>
@@ -35,3 +36,4 @@ function HeaderNavbar() {
         </div>
     );
 }
+
