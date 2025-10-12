@@ -1,0 +1,9 @@
+2025-10-12 20:34:08	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-12 20:44:44	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-12 20:45:35	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:38:11	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:42:13	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:44:37	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:51:22	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:54:04	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}
+2025-10-13 00:55:33	[35mDEBUG[0m	app/app.go:23	Zap logger is initialized	{"mode": "debug", "directory": "./logs"}

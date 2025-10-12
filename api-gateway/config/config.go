@@ -9,7 +9,8 @@ import (
 
 type (
 	Config struct {
-		ZapLogger ZapLogger
+		ZapLogger  ZapLogger
+		HTTPServer HTTPServer
 	}
 
 	HTTPServer struct {
