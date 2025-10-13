@@ -12,30 +12,30 @@ var (
 )
 
 // PlaybookRepo defines storage operations. Implementations: Mongo, Postgres, InMemory, etc.
-type PlaybookRepo interface {
-	Create(pb *model.Playbook) error
-	GetAll() ([]*model.Playbook, error)
-	GetByID(id string) (*model.Playbook, error)
-	Update(pb *model.Playbook) error
-	Delete(id string) error
-}
+// type PlaybookRepo interface {
+// 	Create(pb *model.Playbook) error
+// 	GetAll() ([]*model.Playbook, error)
+// 	GetByID(id string) (*model.Playbook, error)
+// 	Update(pb *model.Playbook) error
+// 	Delete(id string) error
+// }
 
 // PlaybookUsecase defines business operations
-type PlaybookUsecase interface {
-	Create(pb *model.Playbook) (*model.Playbook, error)
-	GetAll() ([]*model.Playbook, error)
-	GetByID(id string) (*model.Playbook, error)
-	Update(pb *model.Playbook) (*model.Playbook, error)
-	Delete(id string) error
-}
+// type PlaybookUsecase interface {
+// 	Create(pb *model.Playbook) (*model.Playbook, error)
+// 	GetAll() ([]*model.Playbook, error)
+// 	GetByID(id string) (*model.Playbook, error)
+// 	Update(pb *model.Playbook) (*model.Playbook, error)
+// 	Delete(id string) error
+// }
 
 type playbookUsecase struct {
 	repo PlaybookRepo
 }
 
-func NewPlaybookUsecase(r PlaybookRepo) PlaybookUsecase {
-	return &playbookUsecase{repo: r}
-}
+// func NewPlaybookUsecase(r PlaybookRepo) PlaybookUsecase {
+// 	return &playbookUsecase{repo: r}
+// }
 
 func (u *playbookUsecase) Create(pb *model.Playbook) (*model.Playbook, error) {
 	if pb.Name == "" {
