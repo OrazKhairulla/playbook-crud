@@ -13,37 +13,23 @@ import (
 )
 
 func main() {
-	r := gin.Default()
+	ctx := context.Background()
 
-	// init in-memory repo (replace with Mongo/Postgres implementation later)
-	repo := inmem.NewInMemoryPlaybookRepo()
-	uc := usecase.NewPlaybookUsecase(repo)
-
-	h := http.NewPlaybookHandler(uc)
-
-	api := r.Group("/api")
-	{
-		pb := api.Group("/playbook")
-		{
-			pb.POST("", h.Create)
-			pb.GET("", h.GetAll)
-			pb.GET(":id", h.GetByID)
-			pb.PUT(":id", h.Update)
-			pb.DELETE(":id", h.Delete)
-		}
+	cfg, err := config.New()
+	if err != nil {
+		fmt.Println("Config Error:", err)
+		os.Exit(1)
 	}
 
-	srv := &http.Server{
-		Addr:    ":8080",
-		Handler: r,
-		// Good practice: set timeouts
-		ReadTimeout:  5 * time.Second,
-		WriteTimeout: 10 * time.Second,
-		IdleTimeout:  120 * time.Second,
+	app, err := app.New(ctx, cfg)
+	if err != nil {
+		fmt.Println(err)
+		os.Exit(1)
 	}
 
-	log.Println("starting server on :8080")
-	if err := srv.ListenAndServe(); err != nil && err != http.ErrServerClosed {
-		log.Fatalf("server failed: %v", err)
+	err = app.Run()
+	if err != nil {
+		fmt.Println(err)
+		os.Exit(1)
 	}
 }
