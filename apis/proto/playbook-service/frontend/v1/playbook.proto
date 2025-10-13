@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package playbook.service.frontend.file.v1;
+
+
+option go_package = "github.com/OrazKhairulla/apis/proto/playbook-service/frontend/v1/playbook.protoc";
+
+service Playbook {
+    rpc CreatePlaybook (CreatePlaybookRequest) returns (CreatePlaybookResponse);
+//    rpc UpdatePlaybook (UpdatePlaybookRequest) returns (UpdatePlaybookResponse);
+//    rpc DeletePlaybook (DeletePlaybookRequest) returns (DeletePlaybookResponse);
+
+}
+
+message CreatePlaybookRequest {
+    string  ID  = 1;               
+	string  Name = 2;
+	string  Description = 3;
+	string  Category = 4;     
+	string  Version = 5;         
+	bool    Deleted = 7;                
+}
+
+message CreatePlaybookResponse {
+    string string_id = 1;
+}
+
