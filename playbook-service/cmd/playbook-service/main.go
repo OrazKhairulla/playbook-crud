@@ -1,15 +1,19 @@
 package main
 
 import (
-	"log"
-	"net/http"
+	// "log"
+	// "net/http"
 	"time"
-
+	"fmt"
+	"os"
 	"github.com/gin-gonic/gin"
 
-	"github.com/OrazKhairulla/playbook-crud/internal/adapters/http"
+//	"github.com/OrazKhairulla/playbook-crud/internal/adapters/http"
 	inmem "github.com/OrazKhairulla/playbook-crud/internal/adapters/repo/inmemory"
 	"github.com/OrazKhairulla/playbook-crud/internal/usecase"
+	"github.com/OrazKhairulla/playbook-crud/playbook-service/config"
+	"github.com/OrazKhairulla/playbook-crud/playbook-service/internal/app"
+	"context"
 )
 
 func main() {
